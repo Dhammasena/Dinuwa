@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-labelledby="title desc">
+  <title id="title">Soul Studio</title><desc id="desc">A circular abstract S emblem and Soul Studio wordmark.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6e4b2"/><stop offset=".48" stop-color="#c89b50"/><stop offset="1" stop-color="#8c6128"/></linearGradient></defs>
+  <circle cx="60" cy="60" r="43" fill="none" stroke="url(#g)" stroke-width="2.2"/>
+  <path d="M81 38c-5-8-13-12-23-12-13 0-23 7-23 18 0 10 8 14 22 18 14 4 21 8 21 17 0 11-10 18-24 18-12 0-21-5-27-14" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="3" fill="#d5ac67"/>
+  <text x="124" y="62" fill="#f4f0e8" font-family="Georgia,serif" font-size="38" letter-spacing="5">SOUL</text>
+  <text x="127" y="88" fill="#d3b477" font-family="Arial,sans-serif" font-size="12" letter-spacing="8">STUDIO</text>
+</svg>
